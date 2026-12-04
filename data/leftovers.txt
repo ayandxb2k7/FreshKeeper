@@ -1,0 +1,6 @@
+LEFT-2001|Vegetable curry|2.0|cups|2026-12-02|2026-12-05|AVAILABLE|Dinner|
+LEFT-2002|Boiled rice|3.0|cups|2026-12-03|2026-12-05|AVAILABLE|Lunch|
+LEFT-2003|Tomato pasta|1.0|pack|2026-11-30|2026-12-02|WASTED|Dinner|Forgot in fridge
+LEFT-2004|Chicken soup|1.0|litre|2026-12-01|2026-12-04|CONSUMED|Dinner|
+LEFT-2005|Fried rice|2.0|cups|2026-11-29|2026-12-01|CONSUMED|Lunch|
+LEFT-2006|Sandwich filling|1.0|pack|2026-12-02|2026-12-04|AVAILABLE|Breakfast|

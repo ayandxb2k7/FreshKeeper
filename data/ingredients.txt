@@ -1,0 +1,18 @@
+ING-1001|Tomato|Vegetables|8.0|pcs|2026-11-23|2026-12-05|Fridge ? vegetable drawer|Use in pasta
+ING-1002|Carrot|Vegetables|6.0|pcs|2026-11-26|2026-12-08|Fridge ? vegetable drawer|Organic
+ING-1003|Onion|Vegetables|10.0|pcs|2026-12-01|2026-12-17|Pantry ? basket|
+ING-1004|Potato|Vegetables|5.0|kg|2026-11-30|2026-12-12|Pantry ? dark shelf|
+ING-1005|Peas|Vegetables|2.0|cups|2026-11-22|2026-12-04|Freezer ? drawer 2|Frozen
+ING-1006|Mushroom|Vegetables|200.0|g|2026-12-01|2026-12-03|Fridge ? shelf 2|Use today
+ING-1007|Apple|Fruits|5.0|pcs|2026-11-29|2026-12-11|Fridge ? fruit drawer|
+ING-1008|Banana|Fruits|6.0|pcs|2026-11-28|2026-12-07|Fruit bowl|Ripe
+ING-1009|Milk|Dairy|1.0|litre|2026-11-25|2026-12-05|Fridge ? door|
+ING-1010|Cheese|Dairy|300.0|g|2026-11-29|2026-12-09|Fridge ? shelf 1|Block cheese
+ING-1011|Egg|Dairy|12.0|pcs|2026-11-28|2026-12-10|Fridge ? egg tray|
+ING-1012|Yogurt|Dairy|500.0|g|2026-11-25|2026-12-02|Fridge ? shelf 2|Expired ? dispose
+ING-1013|Chicken|Meat & Poultry|400.0|g|2026-11-29|2026-12-04|Freezer ? drawer 1|Boneless
+ING-1014|Bread|Bakery|1.0|pack|2026-12-01|2026-12-05|Bread bin|Whole wheat
+ING-1015|Rice|Grains|3.0|kg|2026-11-03|2027-02-01|Pantry ? shelf 1|Basmati
+ING-1016|Pasta|Grains|500.0|g|2026-11-13|2027-01-17|Pantry ? shelf 2|Penne
+ING-1017|Beans|Pantry|2.0|cups|2026-11-08|2027-03-03|Pantry ? shelf 3|
+ING-1018|Garlic|Pantry|8.0|pcs|2026-11-23|2026-12-23|Pantry ? basket|

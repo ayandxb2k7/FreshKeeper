@@ -1,0 +1,3 @@
+SHOP-3001|Celery|2.0|stalks|false|Vegetable Soup
+SHOP-3002|Cream|100.0|ml|false|Mushroom Pasta
+SHOP-3003|Olive oil|1.0|bottle|true|Manual
